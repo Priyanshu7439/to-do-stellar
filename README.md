@@ -36,6 +36,9 @@ Blockchain	Stellar SDK (window.StellarSdk)
 ├── style.css             # Styling (Glassmorphism)
 └── app.js                # Wallet + transaction logic
 ```
+Interface:
+<img width="1152" height="546" alt="Screenshot 2026-03-20 145939" src="https://github.com/user-attachments/assets/cfd74be8-a463-4104-b68d-1e12ca5029ea" />
+
 
 ⚙️ Core Features
 1. Permissionless State
