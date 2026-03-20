@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global To-Do List | Permissionless Dapp</title>
+    <!-- Modern Typeface -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Abstract Dynamic Background Geometry -->
+    <div class="bg-blob blob-purple"></div>
+    <div class="bg-blob blob-blue"></div>
+
+    <main class="container">
+        <header class="header">
+            <div class="header-titles">
+                <h1 class="animated-gradient-text">Global To-Do</h1>
+                <p class="subtitle">Permissionless. Transparent. Decentralized.</p>
+            </div>
+            <button id="connectWalletBtn" class="glass-btn">Connect Wallet</button>
+        </header>
+
+        <section class="info-box glass-card">
+            <p class="info-title">
+                <span class="pulse-dot"></span> Anyone can interact
+            </p>
+            <p class="info-desc">
+                This app demonstrates a completely permissionless Soroban smart contract. 
+                Anyone connected to the ledger can add, complete, or remove tasks from this globally shared list!
+            </p>
+        </section>
+
+        <form id="taskForm" class="add-task-form">
+            <input type="text" id="taskInput" class="task-input" placeholder="Add a task to the global ledger..." required autocomplete="off">
+            <button type="submit" class="submit-btn" id="submitBtn">Add Task</button>
+        </form>
+
+        <section id="taskList" class="task-list">
+            <div class="loading-spinner" id="spinner">
+                <div class="spinner-circle"></div>
+            </div>
+            <div id="emptyState" class="empty-state hidden">
+                <div class="empty-icon">📭</div>
+                <p>The global ledger is empty.</p>
+            </div>
+            <!-- Dynamic tasks injected here via app.js -->
+        </section>
+    </main>
+
+    <!-- Include Stellar SDK via UMD to avoid ESM polyfill errors -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stellar-sdk/11.3.0/stellar-sdk.min.js"></script>
+    <script src="https://unpkg.com/@stellar/freighter-api@latest/dist/index.js"></script>
+    <!-- Our Application Logic as an ES Module -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
