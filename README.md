@@ -37,7 +37,7 @@ Blockchain	Stellar SDK (window.StellarSdk)
 └── app.js                # Wallet + transaction logic
 ```
 Interface:
-<img width="1152" height="546" alt="Screenshot 2026-03-20 145939" src="https://github.com/user-attachments/assets/cfd74be8-a463-4104-b68d-1e12ca5029ea" />
+<img width="1920" height="1080" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/eee6aeb2-8b82-48c6-8740-3fa4a5487c08" />
 
 
 ⚙️ Core Features
